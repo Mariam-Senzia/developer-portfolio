@@ -2,6 +2,33 @@ const useProjects = () => {
   const projects = [
     {
       id: 1,
+      image: "/projects/vantagecrm/performance_dashboard_bde.png",
+      title: "Vantage CRM/ERP",
+      description:
+        "A CRM that handles internal processes and client engagement, from enquiries and payments to team performance",
+      fullDescription:
+        "Vantage CRM is the internal system Vantage Africa uses to manage client engagement and daily operations. Staff use it to follow up on enquiries, track payments, invoices and receipts, manage website content and monitor team performance. It's built with PHP, Laravel and MySQL/MariaDB. I contributed across performance dashboards, finance and HR tools, lead management, content management, bug fixes and general maintenance.",
+      tools: ["PHP", "Laravel", "MySQL"],
+      deliverables: [
+        "Developed a dashboard for sales representatives (BDEs) to track revenue, clients, conversions, commission and follow-ups against targets",
+        "Developed dashboards for department heads (BDOs) and the Business Development Manager (BDM) to track team and department performance",
+        "Developed a CEO dashboard showing revenue, targets, department performance and staff attendance, with drill-down to individuals",
+        "Replaced downloading and emailing reports with one-click submission on the dashboards, from BDE to BDO, BDM and CEO",
+        "Added payslips linked to payment records, so the accountant can send them to one employee or everyone instead of preparing and sending each manually",
+        "Created a searchable employee bank details page with one-click Excel export, eliminating manual data re-entry from individual onboarding files",
+        "Added hot, warm and cold lead tags to prioritise follow-ups, and a contact export for sales staff",
+        "Added an option to mark sponsored clients with a reason, so they aren't counted as revenue",
+        "Maintained the CRM: onboarded employees, fixed data and template errors, and added CMS and course tracking features",
+      ],
+      images: [
+        "/projects/vantagecrm/enquiry_dashbaord.png",
+        "/projects/vantagecrm/performance_dashboard_bdo.png",
+        "/projects/vantagecrm/performance_dashboard_ceo.png",
+        "/projects/vantagecrm/performance_dashboard_bdm.png",
+      ],
+    },
+    {
+      id: 2,
       image: "/projects/fullhouse/Fullhouse-UI.png",
       title: "Fullhouse",
       description:
@@ -38,7 +65,7 @@ const useProjects = () => {
       ],
     },
     {
-      id: 2,
+      id: 3,
       image: "/projects/dukanext/Dukanext-UI.png",
       title: "DukaNext",
       description:
@@ -69,7 +96,7 @@ const useProjects = () => {
       ],
     },
     {
-      id: 3,
+      id: 4,
       image: "/projects/reqdesk/Reqdesk-UI.png",
       title: "Reqdesk",
       description:
@@ -100,7 +127,7 @@ const useProjects = () => {
       ],
     },
     {
-      id: 3,
+      id: 5,
       image: "/projects/blognest/BlogNest-UI.png",
       title: "BlogNest",
       description:
@@ -127,7 +154,7 @@ const useProjects = () => {
       ],
     },
     {
-      id: 4,
+      id: 6,
       image: "/projects/brightstar/Bright-Star-UI.png",
       title: "Bright Star",
       description:
@@ -145,7 +172,7 @@ const useProjects = () => {
       ],
     },
     {
-      id: 5,
+      id: 7,
       image: "/projects/omnifood/Omnifood-UI.png",
       title: "Omnifood",
       description:
@@ -165,7 +192,7 @@ const useProjects = () => {
       ],
     },
     {
-      id: 6,
+      id: 8,
       image: "/projects/safiriafrica/Safiri-Africa-UI.png",
       title: "Safiri Africa",
       description:

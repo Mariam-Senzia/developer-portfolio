@@ -114,20 +114,22 @@ const Hero = () => {
                 mt="20px"
                 gap={{ base: "3", md: "4" }}
               >
-                <Link href={selectedProject?.liveLink} target="_blank">
-                  <Button
-                    rightIcon={<ExternalLinkIcon mt="-2px" fontSize="md" />}
-                    alignItems="center"
-                    bgColor="#56d364"
-                    transition=" all 0.3s ease-in-out"
-                    _hover={{
-                      backgroundColor: "#46ad52",
-                      transform: "translateY(-0.1rem)",
-                    }}
-                  >
-                    Live Link
-                  </Button>
-                </Link>
+                {selectedProject?.liveLink && (
+                  <Link href={selectedProject?.liveLink} target="_blank">
+                    <Button
+                      rightIcon={<ExternalLinkIcon mt="-2px" fontSize="md" />}
+                      alignItems="center"
+                      bgColor="#56d364"
+                      transition=" all 0.3s ease-in-out"
+                      _hover={{
+                        backgroundColor: "#46ad52",
+                        transform: "translateY(-0.1rem)",
+                      }}
+                    >
+                      Live Link
+                    </Button>
+                  </Link>
+                )}
                 {selectedProject?.githubLink && (
                   <Link href={selectedProject?.githubLink} target="_blank">
                     <Button

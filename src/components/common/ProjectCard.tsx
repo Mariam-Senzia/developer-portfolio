@@ -25,7 +25,7 @@ type ProjectsCardProps = {
 export default function ProjectCard({ item, index }: ProjectsCardProps) {
   return (
     <>
-      <Link href={`/projectDetails/${item.title}`}>
+      <Link href={`/projectDetails/${encodeURIComponent(item.title)}`}>
         <MotionCard
           key={index}
           maxW="xl"
