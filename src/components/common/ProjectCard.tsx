@@ -13,6 +13,7 @@ import { FaArrowRight } from "react-icons/fa6";
 
 type ProjectItem = {
   title: string;
+  slug: string;
   image: string;
   description: string;
 };
@@ -25,7 +26,7 @@ type ProjectsCardProps = {
 export default function ProjectCard({ item, index }: ProjectsCardProps) {
   return (
     <>
-      <Link href={`/projectDetails/${encodeURIComponent(item.title)}`}>
+      <Link href={`/projectDetails/${item.slug}`}>
         <MotionCard
           key={index}
           maxW="xl"

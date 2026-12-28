@@ -18,11 +18,11 @@ import { FaArrowRight } from "react-icons/fa";
 
 const Hero = () => {
   const projects = useProjects();
-  const { title } = useParams();
+  const { slug } = useParams();
 
-  const selectedProject = projects.find((item) => {
-    return item.title.toLowerCase() === title?.toLowerCase();
-  });
+  const selectedProject = projects.find(
+    (item) => item.slug?.toLocaleLowerCase() === slug?.toLocaleLowerCase(),
+  );
 
   return (
     <>

@@ -4,6 +4,7 @@ const useProjects = () => {
       id: 1,
       image: "/projects/vantagecrm/performance_dashboard_bde.png",
       title: "Vantage CRM/ERP",
+      slug: "vantage-crm-erp",
       description:
         "A CRM that handles internal processes and client engagement, from enquiries and payments to team performance",
       fullDescription:
@@ -31,6 +32,7 @@ const useProjects = () => {
       id: 2,
       image: "/projects/fullhouse/Fullhouse-UI.png",
       title: "Fullhouse",
+      slug: "fullhouse",
       description:
         "A full-stack event ticketing platform with payment integration, automated PDF tickets and QR code check-in",
       fullDescription:
@@ -68,6 +70,7 @@ const useProjects = () => {
       id: 3,
       image: "/projects/dukanext/Dukanext-UI.png",
       title: "DukaNext",
+      slug: "dukanext",
       description:
         "An eCommerce platform that enables shop owners to create, customize and manage their own online stores",
       fullDescription:
@@ -99,6 +102,7 @@ const useProjects = () => {
       id: 4,
       image: "/projects/reqdesk/Reqdesk-UI.png",
       title: "Reqdesk",
+      slug: "reqdesk",
       description:
         "A request tracking app where users can submit requests and admins can view, filter, and manage them from a dashboard",
       fullDescription:
@@ -130,6 +134,7 @@ const useProjects = () => {
       id: 5,
       image: "/projects/blognest/BlogNest-UI.png",
       title: "BlogNest",
+      slug: "blognest",
       description:
         "A blog platform where users can view blogs, filter them by category, and publish their own after signing in",
       fullDescription:
@@ -157,6 +162,7 @@ const useProjects = () => {
       id: 6,
       image: "/projects/brightstar/Bright-Star-UI.png",
       title: "Bright Star",
+      slug: "bright-star",
       description:
         "A professional cleaning and pest control service offering reliable, affordable, and eco-friendly solutions for homes and offices.",
       fullDescription:
@@ -175,6 +181,7 @@ const useProjects = () => {
       id: 7,
       image: "/projects/omnifood/Omnifood-UI.png",
       title: "Omnifood",
+      slug: "omnifood",
       description:
         "An AI-powered landing page promoting healthy eating through personalized meal plans.",
       fullDescription:
@@ -195,6 +202,7 @@ const useProjects = () => {
       id: 8,
       image: "/projects/safiriafrica/Safiri-Africa-UI.png",
       title: "Safiri Africa",
+      slug: "safiri-africa",
       description:
         "A centralized platform where travelers can access comprehensive and unlimited information about African travel destinations",
       fullDescription:
