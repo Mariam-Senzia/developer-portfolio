@@ -96,6 +96,34 @@ const useProjects = () => {
     },
     {
       id: 4,
+      image: "/projects/vantagestudygenius/portal-1.png",
+      title: "StudyGenius Website & Partner Portal",
+      slug: "studygenius",
+      description:
+        "An AI-powered study platform that helps students and working professionals prepare for professional examinations",
+      fullDescription:
+        "StudyGenius is Vantage Africa's exam preparation platform, where learners choose a programme, such as CPA(K) or CHRP, register and follow a personalised study plan. I built a referral and commission portal for sales representatives who sell the courses, and added a course detail page. I also maintain the website by adding and updating features on request.",
+
+      tools: ["PHP", "JavaScript", "HTML", "CSS", "MySQL"],
+      liveLink: "https://www.studygenius.tech/",
+      deliverables: [
+        "Built a portal for sales representatives who sell the courses, where each gets a unique referral code and tracks the commission earned from their students' payments",
+        "Added the referral code to registration, so the sales representative is automatically credited when a student signs up with it",
+        "Built an admin view to track each representative's performance, approve payouts and mark them as paid once the money is sent",
+        "Built the sponsorship application feature end to end, where students apply online and the academic team reviews applications in the CRM",
+        "Added course selection and pricing to the registration form and tested the full flow",
+        "Built a new course detail page",
+        "Maintained the website, including homepage updates and other features on request",
+      ],
+      images: [
+        "/projects/vantagestudygenius/portal-3.png",
+        "/projects/vantagestudygenius/portal-2.png",
+        "/projects/vantagestudygenius/studygenius-home.png",
+        "/projects/vantagestudygenius/studygenius-1.png",
+      ],
+    },
+    {
+      id: 5,
       image: "/projects/dukanext/Dukanext-UI.png",
       title: "DukaNext",
       slug: "dukanext",
@@ -127,7 +155,7 @@ const useProjects = () => {
       ],
     },
     {
-      id: 5,
+      id: 6,
       image: "/projects/reqdesk/Reqdesk-UI.png",
       title: "Reqdesk",
       slug: "reqdesk",
@@ -159,7 +187,7 @@ const useProjects = () => {
       ],
     },
     {
-      id: 6,
+      id: 7,
       image: "/projects/blognest/BlogNest-UI.png",
       title: "BlogNest",
       slug: "blognest",
@@ -187,7 +215,7 @@ const useProjects = () => {
       ],
     },
     {
-      id: 7,
+      id: 8,
       image: "/projects/brightstar/Bright-Star-UI.png",
       title: "Bright Star",
       slug: "bright-star",
@@ -206,7 +234,7 @@ const useProjects = () => {
       ],
     },
     {
-      id: 8,
+      id: 9,
       image: "/projects/omnifood/Omnifood-UI.png",
       title: "Omnifood",
       slug: "omnifood",
@@ -227,7 +255,7 @@ const useProjects = () => {
       ],
     },
     {
-      id: 9,
+      id: 10,
       image: "/projects/safiriafrica/Safiri-Africa-UI.png",
       title: "Safiri Africa",
       slug: "safiri-africa",
