@@ -3,7 +3,7 @@ const useProjects = () => {
     {
       id: 1,
       image: "/projects/vantagecrm/performance_dashboard_bde.png",
-      title: "Vantage CRM/ERP",
+      title: "Vantage Africa CRM/ERP",
       slug: "vantage-crm-erp",
       description:
         "A CRM that handles internal processes and client engagement, from enquiries and payments to team performance",
@@ -68,6 +68,34 @@ const useProjects = () => {
     },
     {
       id: 3,
+      image: "/projects/vantagewebsite/international-main.png",
+      title: "Vantage Africa Website",
+      slug: "vantage-africa-website",
+      description:
+        "A training and consultancy website for exploring programmes and registering for general or personalised training",
+      fullDescription:
+        "A training and consultancy website for Vantage Africa. Visitors can browse virtual, international and academic programmes, request corporate training and explore digital solutions. I contributed by integrating it with the learning platform, linking course access to payments, revamping the Corporate and International pages and generally maintaining the site.",
+      tools: ["PHP", "JavaScript", "HTML", "CSS", "MySQL"],
+      liveLink: "https://vantageafricaleaders.com/",
+      deliverables: [
+        "Integrated the website with the Academic department's Learning Management System (LMS), so users register on the website and are signed in to their dashboard automatically, with their selected units and pricing",
+        "Linked course access to payment status, so content unlocks as users pay (limited, partial or full), with instalment plans, in-dashboard payment and due-date reminders from 10 days before",
+        "Revamped the Corporate and International pages, implementing the new design and functionality, including working forms and buttons",
+        "Connected the corporate proposal form to the CRM, so submissions reach the corporate team directly",
+        "Fixed the academic programmes page's content, layout and pricing pop-up, and ensured clients receive the correct invoices and admission letters by email",
+        "Fixed homepage pagination and the registration page header, and added form validation to the registration form",
+        "Audited the website's layout, responsiveness, navigation, content and functionality, then identified and fixed issues",
+      ],
+      images: [
+        "/projects/vantagewebsite/vantage_homepage.png",
+        "/projects/vantagewebsite/vantage_corpoarte_page.png",
+        "/projects/vantagewebsite/vantage_academic_page.png",
+
+        "/projects/vantagewebsite/international_me.png",
+      ],
+    },
+    {
+      id: 4,
       image: "/projects/dukanext/Dukanext-UI.png",
       title: "DukaNext",
       slug: "dukanext",
@@ -99,7 +127,7 @@ const useProjects = () => {
       ],
     },
     {
-      id: 4,
+      id: 5,
       image: "/projects/reqdesk/Reqdesk-UI.png",
       title: "Reqdesk",
       slug: "reqdesk",
@@ -131,7 +159,7 @@ const useProjects = () => {
       ],
     },
     {
-      id: 5,
+      id: 6,
       image: "/projects/blognest/BlogNest-UI.png",
       title: "BlogNest",
       slug: "blognest",
@@ -159,7 +187,7 @@ const useProjects = () => {
       ],
     },
     {
-      id: 6,
+      id: 7,
       image: "/projects/brightstar/Bright-Star-UI.png",
       title: "Bright Star",
       slug: "bright-star",
@@ -178,7 +206,7 @@ const useProjects = () => {
       ],
     },
     {
-      id: 7,
+      id: 8,
       image: "/projects/omnifood/Omnifood-UI.png",
       title: "Omnifood",
       slug: "omnifood",
@@ -199,7 +227,7 @@ const useProjects = () => {
       ],
     },
     {
-      id: 8,
+      id: 9,
       image: "/projects/safiriafrica/Safiri-Africa-UI.png",
       title: "Safiri Africa",
       slug: "safiri-africa",
